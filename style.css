@@ -1,0 +1,50 @@
+body{
+    background-color: rgb(55, 55, 55);
+}
+img, iframe{
+    display: block;
+    margin: 0 auto;
+}
+h1{
+    text-align: center;
+    color: white;
+    font-size: 45px;
+}
+p{
+    color: white;
+    font-size: 30px;
+}
+li{
+    display: inline-block;
+}
+a{
+    text-decoration: none;
+    color: rgb(251, 251, 252);
+    font-size: 30px;
+    padding: 10px 20px 10px 20px;
+    background-color: rgb(120, 120, 120);
+    border-radius: 5px;
+}
+ul{
+    text-align: center
+}
+a:hover{
+    background-color: rgb(254, 254, 254);
+    color: black;
+}
+.size{
+    width: 500px;
+    height: 300px;
+}
+#size{
+    width: 1200px;
+    height: 500px;
+}
+.but{
+    text-decoration: none;
+    color: rgb(51, 255, 0);
+    font-size: 30px;
+    padding: 10px 20px 10px 20px;
+    background-color: rgb(255, 0, 0);
+    border-radius: 5px;
+}
